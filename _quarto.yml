@@ -10,6 +10,7 @@ project:
     - 06-additionality/markdowns/06-additionality.qmd
     - 07-risk/markdowns/07-risk.qmd
     - 08-uncertainty/markdowns/08-uncertainty.qmd
+    - 08-uncertainty/markdowns/primers.qmd
     - references.qmd
 
 book:
@@ -28,6 +29,8 @@ book:
     - 06-additionality/markdowns/06-additionality.qmd
     - 07-risk/markdowns/07-risk.qmd
     - 08-uncertainty/markdowns/08-uncertainty.qmd
+  appendices:
+    - 08-uncertainty/markdowns/primers.qmd
     - references.qmd
 
 bibliography: assets/references.bib

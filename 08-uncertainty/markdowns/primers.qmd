@@ -1,17 +1,5 @@
 ---
 title: "Statistical Primers"
-execute:
-  eval: true
-  echo: true
-  warning: false
-  message: false
-knitr:
-  opts_chunk:
-    prefer-html: true
-    dev: "png"
-    dpi: 300
-bibliography: ./references/references.bib
-csl: ./references/apa.csl
 ---
 
 The chapters assume you can read a standard error, combine two uncertainties, and
