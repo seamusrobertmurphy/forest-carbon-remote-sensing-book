@@ -31,3 +31,8 @@ drafts/_out/
 # Operating system
 .DS_Store
 ._*
+
+# Per-chapter render, copied up by render.sh
+/_chapters/
+
+**/*.quarto_ipynb

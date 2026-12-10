@@ -1,5 +1,16 @@
 project:
   type: book
+  render:
+    - index.qmd
+    - 01-area/markdowns/01-area.qmd
+    - 02-field-measurement/markdowns/02-field-measurement.qmd
+    - 03-biomass/markdowns/03-biomass.qmd
+    - 04-classification/markdowns/04-classification.qmd
+    - 05-emissions/markdowns/05-emissions.qmd
+    - 06-additionality/markdowns/06-additionality.qmd
+    - 07-risk/markdowns/07-risk.qmd
+    - 08-uncertainty/markdowns/08-uncertainty.qmd
+    - references.qmd
 
 book:
   title: "Remote Sensing for Forest Carbon Accounting"
@@ -9,24 +20,48 @@ book:
   date: last-modified
   chapters:
     - index.qmd
-    - 01-area/index.qmd
-    - 02-field-measurement/index.qmd
-    - 03-biomass/index.qmd
-    - 04-classification/index.qmd
-    - 05-emissions/index.qmd
-    - 06-additionality/index.qmd
-    - 07-risk/index.qmd
-    - 08-uncertainty/index.qmd
+    - 01-area/markdowns/01-area.qmd
+    - 02-field-measurement/markdowns/02-field-measurement.qmd
+    - 03-biomass/markdowns/03-biomass.qmd
+    - 04-classification/markdowns/04-classification.qmd
+    - 05-emissions/markdowns/05-emissions.qmd
+    - 06-additionality/markdowns/06-additionality.qmd
+    - 07-risk/markdowns/07-risk.qmd
+    - 08-uncertainty/markdowns/08-uncertainty.qmd
+    - references.qmd
+
+bibliography: assets/references.bib
+csl: assets/apa.csl
 
 number-sections: true
 
 execute:
   echo: true
+  warning: false
+  message: false
+  error: true
   freeze: auto
 
 format:
   html:
     toc: true
+    toc-depth: 3
+    theme:
+      - default
+      - assets/styles.scss
     code-overflow: wrap
+    df-print: kable
   docx:
     toc: true
+    reference-doc: assets/reference.docx
+    highlight-style: github
+    df-print: kable
+
+engine: knitr
+
+knitr:
+  opts_chunk:
+    collapse: true
+    comment: "#>"
+    dev: "png"
+    dpi: 300

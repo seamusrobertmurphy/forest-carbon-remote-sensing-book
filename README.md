@@ -4,7 +4,7 @@ Working title, 10 December 2026. A book on building and verifying a forest carbo
 
 ## Chapters
 
-Each chapter is a self-contained folder holding its text, code and data.
+Each chapter is a self-contained folder. The Word file at the top of the folder, such as `01-area/01-area.docx`, is the latest render of that chapter, for reading and comment. The `markdowns` folder holds the Quarto source, and `data` holds the inputs and the scripts that built them. A chapter's source file, such as `01-area/markdowns/01-area.qmd`, joins the sections kept as separate files beside it. Files in `markdowns` that the chapter does not include, such as `primers.qmd`, are earlier material kept for reference.
 
 1. `01-area`. Project boundaries and the error in a GPS position.
 2. `02-field-measurement`. Ground plots, tree height and airborne lidar.
@@ -21,7 +21,7 @@ Two public sites carry the worked examples. Soaproot Saddle, a site of the Natio
 
 ## Building
 
-Render the book with `quarto render` from the repository root. Drafts render on their own with `quarto render` inside `drafts/`. Downloading NEON data needs a free NEON token, kept in `~/.Renviron` as `NEON_TOKEN` and never in this repository.
+Run `./render.sh` from the repository root. It renders the whole book to `_book/`, as a website and as one Word file, then writes each chapter's Word file into its folder. Drafts render on their own with `quarto render` inside `drafts/`. Downloading NEON data needs a free NEON token, kept in `~/.Renviron` as `NEON_TOKEN` and never in this repository.
 
 ## Earlier Work
 
