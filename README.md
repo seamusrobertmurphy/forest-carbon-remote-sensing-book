@@ -21,7 +21,7 @@ Two public sites carry the worked examples. Soaproot Saddle, a site of the Natio
 
 ## Building
 
-Run `./render.sh` from the repository root. It renders the whole book to `_book/`, as a website and as one Word file, then writes each chapter's Word file into its folder. Drafts render on their own with `quarto render` inside `drafts/`. Downloading NEON data needs a free NEON token, kept in `~/.Renviron` as `NEON_TOKEN` and never in this repository.
+Run `./render.sh` from the repository root. It renders the whole book to `_book/` as a website, copies the full book's Word file to the top folder, then writes each chapter's Word file into its folder. Drafts render on their own with `quarto render` inside `drafts/`. Downloading NEON data needs a free NEON token, kept in `~/.Renviron` as `NEON_TOKEN` and never in this repository.
 
 ## Earlier Work
 
