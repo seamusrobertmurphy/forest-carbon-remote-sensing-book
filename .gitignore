@@ -1,0 +1,33 @@
+# Private keys and working files. Never remove these lines.
+tasks/
+.Renviron
+*.key
+keys.txt
+
+# Claude Code local state
+.claude/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+*_cache/
+
+# Quarto
+/.quarto/
+/_book/
+/_freeze/
+drafts/.quarto/
+drafts/_freeze/
+drafts/_out/
+*_files/
+/*.html
+/site_libs/
+
+# Downloads rebuilt by code
+**/data/cache/
+
+# Operating system
+.DS_Store
+._*

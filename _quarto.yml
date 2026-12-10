@@ -1,0 +1,32 @@
+project:
+  type: book
+
+book:
+  title: "Remote Sensing for Forest Carbon Accounting"
+  author:
+    - name: Murphy, S
+      orcid: 0000-0002-1792-0351
+  date: last-modified
+  chapters:
+    - index.qmd
+    - 01-area/index.qmd
+    - 02-field-measurement/index.qmd
+    - 03-biomass/index.qmd
+    - 04-classification/index.qmd
+    - 05-emissions/index.qmd
+    - 06-additionality/index.qmd
+    - 07-risk/index.qmd
+    - 08-uncertainty/index.qmd
+
+number-sections: true
+
+execute:
+  echo: true
+  freeze: auto
+
+format:
+  html:
+    toc: true
+    code-overflow: wrap
+  docx:
+    toc: true
